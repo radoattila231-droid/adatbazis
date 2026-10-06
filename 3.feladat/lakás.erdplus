@@ -1,0 +1,372 @@
+{
+  "diagramType": 1,
+  "data": {
+    "nodes": [
+      {
+        "id": "7a5ae879-827f-4c27-9773-3fd9d36a1230",
+        "type": "Entity",
+        "position": {
+          "x": 632,
+          "y": 211
+        },
+        "data": {
+          "label": "Bérház",
+          "type": "Regular",
+          "isConnectable": true,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "c05d8447-1b43-4296-943b-e419082ff543",
+        "parentId": "7a5ae879-827f-4c27-9773-3fd9d36a1230",
+        "type": "Attribute",
+        "position": {
+          "x": -6.429395695523604e-15,
+          "y": -105
+        },
+        "data": {
+          "label": "HouseID",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "b865d0c0-4512-4a3c-af9b-e04eef664045",
+        "parentId": "7a5ae879-827f-4c27-9773-3fd9d36a1230",
+        "type": "Attribute",
+        "position": {
+          "x": 74.24621202458748,
+          "y": -74.24621202458749
+        },
+        "data": {
+          "label": "Street",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "afacb092-89e9-48cb-90ad-7cb0425f6af3",
+        "type": "Entity",
+        "position": {
+          "x": 998,
+          "y": 297
+        },
+        "data": {
+          "label": "Lakás",
+          "type": "Weak",
+          "isConnectable": true,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "0452b426-8eea-4622-9eea-2880c962ec08",
+        "parentId": "afacb092-89e9-48cb-90ad-7cb0425f6af3",
+        "type": "Attribute",
+        "position": {
+          "x": -6.429395695523604e-15,
+          "y": -105
+        },
+        "data": {
+          "label": "AptNum",
+          "types": {
+            "Unique": false,
+            "Partially Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false
+      },
+      {
+        "id": "0d821393-23c2-47d9-bd72-21318081d90c",
+        "parentId": "afacb092-89e9-48cb-90ad-7cb0425f6af3",
+        "type": "Attribute",
+        "position": {
+          "x": 74.24621202458748,
+          "y": -74.24621202458749
+        },
+        "data": {
+          "label": "Size",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false
+      },
+      {
+        "id": "060af382-633e-4abd-8e99-dab4b21f735e",
+        "parentId": "afacb092-89e9-48cb-90ad-7cb0425f6af3",
+        "type": "Attribute",
+        "position": {
+          "x": 105,
+          "y": -1.2858791391047208e-14
+        },
+        "data": {
+          "label": "Rooms",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "4fc1fdb0-decf-452b-9622-a2eba5ad90b5",
+        "type": "Entity",
+        "position": {
+          "x": 726,
+          "y": 517
+        },
+        "data": {
+          "label": "Lakó",
+          "type": "Regular",
+          "isConnectable": true,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "f3d26524-d0c9-4bef-9d0b-25f752ef2e4c",
+        "parentId": "4fc1fdb0-decf-452b-9622-a2eba5ad90b5",
+        "type": "Attribute",
+        "position": {
+          "x": -127,
+          "y": -1
+        },
+        "data": {
+          "label": "ResidentID",
+          "types": {
+            "Unique": true,
+            "Partially Unique": false
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "f023e297-85c3-4f82-bc73-efb4879b1df9",
+        "parentId": "4fc1fdb0-decf-452b-9622-a2eba5ad90b5",
+        "type": "Attribute",
+        "position": {
+          "x": 95.24621202458752,
+          "y": 68.75378797541248
+        },
+        "data": {
+          "label": "Name",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "6777b725-fbcc-4968-824c-e2a1669c1495",
+        "type": "Relationship",
+        "position": {
+          "x": 815,
+          "y": 254
+        },
+        "data": {
+          "label": "Tartalmaz",
+          "sourceEntityDetails": {
+            "id": "7a5ae879-827f-4c27-9773-3fd9d36a1230",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "afacb092-89e9-48cb-90ad-7cb0425f6af3",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "isSelected": true,
+          "isConnectable": false,
+          "isIdentifying": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": true
+      },
+      {
+        "id": "28049e1d-dd9d-45ad-9254-b8551f6133e5",
+        "type": "Relationship",
+        "position": {
+          "x": 862,
+          "y": 407
+        },
+        "data": {
+          "label": "Lakja",
+          "sourceEntityDetails": {
+            "id": "afacb092-89e9-48cb-90ad-7cb0425f6af3",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "targetEntityDetails": {
+            "id": "4fc1fdb0-decf-452b-9622-a2eba5ad90b5",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "b5c77c8e-c369-4ba4-a56b-3c8a9252cadb",
+        "type": "Attribute",
+        "source": "7a5ae879-827f-4c27-9773-3fd9d36a1230",
+        "target": "c05d8447-1b43-4296-943b-e419082ff543"
+      },
+      {
+        "id": "f65c3e91-2500-4ff4-bac3-21fc575c1f6f",
+        "type": "Attribute",
+        "source": "7a5ae879-827f-4c27-9773-3fd9d36a1230",
+        "target": "b865d0c0-4512-4a3c-af9b-e04eef664045"
+      },
+      {
+        "id": "be49915d-2e5a-4b90-bbdc-ba3f1a662ad6",
+        "type": "Attribute",
+        "source": "afacb092-89e9-48cb-90ad-7cb0425f6af3",
+        "target": "0452b426-8eea-4622-9eea-2880c962ec08"
+      },
+      {
+        "id": "ae916597-57bf-40c5-a375-4e95125d4788",
+        "type": "Attribute",
+        "source": "afacb092-89e9-48cb-90ad-7cb0425f6af3",
+        "target": "0d821393-23c2-47d9-bd72-21318081d90c"
+      },
+      {
+        "id": "9ef6756f-c7e3-4beb-b09c-9f295c993c35",
+        "type": "Attribute",
+        "source": "afacb092-89e9-48cb-90ad-7cb0425f6af3",
+        "target": "060af382-633e-4abd-8e99-dab4b21f735e"
+      },
+      {
+        "id": "45b568c3-e5de-48ac-88c5-9c9c4e00dd52",
+        "type": "Attribute",
+        "source": "4fc1fdb0-decf-452b-9622-a2eba5ad90b5",
+        "target": "f3d26524-d0c9-4bef-9d0b-25f752ef2e4c"
+      },
+      {
+        "id": "14d57646-3de1-4ac4-887e-171c12c39ce4",
+        "type": "Attribute",
+        "source": "4fc1fdb0-decf-452b-9622-a2eba5ad90b5",
+        "target": "f023e297-85c3-4f82-bc73-efb4879b1df9"
+      },
+      {
+        "id": "6777b725-fbcc-4968-824c-e2a1669c1495->7a5ae879-827f-4c27-9773-3fd9d36a1230;7a5ae879-827f-4c27-9773-3fd9d36a1230->afacb092-89e9-48cb-90ad-7cb0425f6af3",
+        "type": "Relationship",
+        "source": "6777b725-fbcc-4968-824c-e2a1669c1495",
+        "target": "7a5ae879-827f-4c27-9773-3fd9d36a1230",
+        "data": {
+          "id": "6777b725-fbcc-4968-824c-e2a1669c1495->7a5ae879-827f-4c27-9773-3fd9d36a1230",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "6777b725-fbcc-4968-824c-e2a1669c1495->afacb092-89e9-48cb-90ad-7cb0425f6af3;7a5ae879-827f-4c27-9773-3fd9d36a1230->afacb092-89e9-48cb-90ad-7cb0425f6af3",
+        "type": "Relationship",
+        "source": "6777b725-fbcc-4968-824c-e2a1669c1495",
+        "target": "afacb092-89e9-48cb-90ad-7cb0425f6af3",
+        "data": {
+          "id": "6777b725-fbcc-4968-824c-e2a1669c1495->afacb092-89e9-48cb-90ad-7cb0425f6af3",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "28049e1d-dd9d-45ad-9254-b8551f6133e5->afacb092-89e9-48cb-90ad-7cb0425f6af3;afacb092-89e9-48cb-90ad-7cb0425f6af3->4fc1fdb0-decf-452b-9622-a2eba5ad90b5",
+        "type": "Relationship",
+        "source": "28049e1d-dd9d-45ad-9254-b8551f6133e5",
+        "target": "afacb092-89e9-48cb-90ad-7cb0425f6af3",
+        "data": {
+          "id": "28049e1d-dd9d-45ad-9254-b8551f6133e5->afacb092-89e9-48cb-90ad-7cb0425f6af3",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "28049e1d-dd9d-45ad-9254-b8551f6133e5->4fc1fdb0-decf-452b-9622-a2eba5ad90b5;afacb092-89e9-48cb-90ad-7cb0425f6af3->4fc1fdb0-decf-452b-9622-a2eba5ad90b5",
+        "type": "Relationship",
+        "source": "28049e1d-dd9d-45ad-9254-b8551f6133e5",
+        "target": "4fc1fdb0-decf-452b-9622-a2eba5ad90b5",
+        "data": {
+          "id": "28049e1d-dd9d-45ad-9254-b8551f6133e5->4fc1fdb0-decf-452b-9622-a2eba5ad90b5",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "Many"
+        }
+      }
+    ],
+    "viewport": {
+      "x": 13,
+      "y": 40,
+      "zoom": 1
+    }
+  },
+  "name": "lakás",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 447520
+  },
+  "id": 626832,
+  "updatedAtTimestamp": 1790688084
+}
