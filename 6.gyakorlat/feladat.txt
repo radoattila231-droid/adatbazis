@@ -1,0 +1,21 @@
+CREATE TABLE Tanfolyam (
+    tkod INT PRIMARY KEY,
+    megnevezes VARCHAR(100) NOT NULL,
+    tipus VARCHAR(30),
+    ar INT CHECK (ar > 0)
+);
+
+CREATE TABLE Resztvevo (
+    tajszam CHAR(13) PRIMARY KEY,
+    nev VARCHAR(80) NOT NULL,
+    lakcim VARCHAR(150)
+);
+
+CREATE TABLE Befizetes (
+    befizetes_id INT PRIMARY KEY,
+    tkod INT NOT NULL,
+    diak_id CHAR(13) NOT NULL,
+    osszeg INT CHECK (osszeg > 0),
+    FOREIGN KEY (tkod) REFERENCES Tanfolyam(tkod),
+    FOREIGN KEY (diak_id) REFERENCES Resztvevo(tajszam)
+);
