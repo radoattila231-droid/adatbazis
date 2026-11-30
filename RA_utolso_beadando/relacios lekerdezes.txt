@@ -1,0 +1,9 @@
+1.A 'Kesz' allapotu munkalapok azonositoja es munkadija (szelekció + projekció):
+pi munkalap_id, munkadij (sigma allapot = 'Kesz' (munkalap))
+
+2.A munkalapok azonositoja, a javitott auto tipusa es a muhely neve (összekapcsolás):
+
+pi ml.munkalap_id, a.tipus, m.nev (munkalap ml join ml.alvazszam = a.alvazszam auto a join ml.muhely_id = m.muhely_id muhely m)
+
+3.Munkalaponkent felhasznalt alkatreszek osszes darabszama (csoportosítás és aggregáció):
+gamma munkalap_id ; sum(mennyiseg) -> osszes_db (felhasznal)

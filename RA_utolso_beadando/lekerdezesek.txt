@@ -1,0 +1,17 @@
+Munkalapok az ugyfel nevevel, rendszammal es muhelynevel:
+
+
+SELECT ml.munkalap_id, u.nev AS ugyfel_nev, a.rendszam, m.nev AS muhely_nev, ml.allapot, ml.munkadij
+FROM munkalap ml
+INNER JOIN auto a ON ml.alvazszam = a.alvazszam
+INNER JOIN ugyfel u ON a.ugyfel_id = u.ugyfel_id
+INNER JOIN muhely m ON ml.muhely_id = m.muhely_id
+ORDER BY ml.nyitas_datum DESC;
+
+Munkalaponkenti felhasznalt alkatreszek osszkoltsege:
+
+SELECT f.munkalap_id, SUM(f.mennyiseg * al.egysegar) AS alkatresz_osszeg
+FROM felhasznal f
+INNER JOIN alkatresz al ON f.alkatresz_id = al.alkatresz_id
+GROUP BY f.munkalap_id
+ORDER BY f.munkalap_id;

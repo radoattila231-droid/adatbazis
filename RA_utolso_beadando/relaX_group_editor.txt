@@ -1,0 +1,42 @@
+group: szerelomuhely_db
+
+ugyfel = {
+ugyfel_id:number, nev:string, telefon:string, varos:string, utca_hazszam:string
+1, 'Nagy Bela', '301234567', 'Miskolc', 'Szechenyi u. 15.'
+2, 'Kiss Anna', null, 'Eger', 'Kossuth Lajos u. 9.'
+3, 'Toth Peter', '709876543', 'Debrecen', 'Petofi ter 4.'
+}
+
+auto = {
+alvazszam:string, rendszam:string, tipus:string, evjarat:number, ugyfel_id:number
+'WDB2030061A001', 'ABC-123', 'Mercedes-Benz C220', 2012, 1
+'WVWZZZ1KZ8W002', 'DEF-456', 'Volkswagen Golf 1.6 FSI', 2007, 2
+'VF1RFA000000003', 'GHI-789', 'Renault Clio', 2018, 3
+}
+
+muhely = {
+muhely_id:number, nev:string, szerelo_nev:string
+1, '2-es Akna', 'Kovacs Istvan'
+2, 'Diagnosztikai allas', 'Varga Zoltan'
+}
+
+alkatresz = {
+alkatresz_id:number, nev:string, egysegar:number
+10, 'Olajszuro', 4500
+11, 'Fekbetet keszlet', 18500
+12, 'Motorolaj 5W-30', 14000
+}
+
+munkalap = {
+munkalap_id:number, nyitas_datum:string, allapot:string, munkadij:number, alvazszam:string, muhely_id:number
+5001, '2026-11-05', 'Kesz', 25000, 'WDB2030061A001', 1
+5002, '2026-11-12', 'Folyamatban', 40000, 'WVWZZZ1KZ8W002', 1
+5003, '2026-11-18', 'Kesz', 15000, 'VF1RFA000000003', 2
+}
+
+felhasznal = {
+munkalap_id:number, alkatresz_id:number, mennyiseg:number
+5001, 10, 1
+5001, 12, 5
+5002, 11, 1
+}
