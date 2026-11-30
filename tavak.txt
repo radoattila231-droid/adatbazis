@@ -1,0 +1,118 @@
+1.
+SELECT nev, tipus
+FROM alloviz
+WHERE tipus = 'morotvató';
+
+2.
+SELECT nev
+FROM alloviz
+WHERE vizgyujto > 100;
+
+3.
+SELECT AVG(terulet) AS "átlagos terület"
+FROM alloviz
+WHERE tipus = 'bányató';
+
+
+4.
+SELECT nev
+FROM telepulesgps
+WHERE id = 382;
+
+
+5.
+SELECT nev
+FROM telepulesgps
+WHERE nev LIKE 'S%';
+
+6.
+SELECT DISTINCT tipus
+FROM alloviz
+WHERE tipus IS NOT NULL;
+
+7.SELECT DISTINCT t.nev
+FROM telepulesgps t
+JOIN helykapcs h ON t.id = h.gpsid
+JOIN alloviz a ON h.allovizid = a.id
+WHERE a.nev = 'Balaton';
+
+8.
+SELECT a.nev AS alloviznev, COUNT(h.gpsid) AS db
+FROM alloviz a
+LEFT JOIN helykapcs h ON a.id = h.allovizid
+GROUP BY a.id, a.nev;
+
+9.
+SELECT a.nev, COUNT(h.gpsid) AS db
+FROM alloviz a
+JOIN helykapcs h ON a.id = h.allovizid
+GROUP BY a.id, a.nev
+ORDER BY db DESC
+FETCH FIRST 1 ROWS WITH TIES;
+
+10.
+SELECT nev, tipus, terulet
+FROM alloviz
+WHERE terulet BETWEEN 3 AND 10
+  AND vizgyujto >= terulet * 10;
+
+11.
+SELECT a.nev AS to_nev, t.nev AS telepules_nev
+FROM alloviz a
+JOIN helykapcs h ON a.id = h.allovizid
+JOIN telepulesgps t ON h.gpsid = t.id
+ORDER BY a.nev ASC, t.nev ASC;
+
+
+12.
+SELECT a.nev, COUNT(DISTINCT h.gpsid) AS telepulesek_szama
+FROM alloviz a
+JOIN helykapcs h ON a.id = h.allovizid
+GROUP BY a.id, a.nev
+HAVING COUNT(DISTINCT h.gpsid) >= 3;
+
+
+13.
+SELECT a.nev, COUNT(DISTINCT h.gpsid) AS telepulesek_szama
+FROM alloviz a
+JOIN helykapcs h ON a.id = h.allovizid
+WHERE a.tipus = 'morotvató'
+GROUP BY a.id, a.nev
+HAVING COUNT(DISTINCT h.gpsid) >= 2;
+
+
+14.
+SELECT tipus, COUNT(DISTINCT id) AS db
+FROM alloviz
+WHERE tipus IS NOT NULL
+GROUP BY tipus
+HAVING COUNT(DISTINCT id) >= 4;
+
+
+15.
+SELECT a.nev AS alloviz_nev, t.nev AS telepules_nev
+FROM alloviz a
+LEFT JOIN helykapcs h ON a.id = h.allovizid
+LEFT JOIN telepulesgps t ON h.gpsid = t.id;
+
+
+16.
+SELECT t.nev AS telepules_nev, a.nev AS alloviz_nev
+FROM telepulesgps t
+LEFT JOIN helykapcs h ON t.id = h.gpsid
+LEFT JOIN alloviz a ON h.allovizid = a.id;
+
+
+17.
+SELECT nev, terulet
+FROM alloviz
+WHERE terulet > (
+    SELECT AVG(terulet)
+    FROM alloviz
+);
+
+
+18
+
+
+19.
